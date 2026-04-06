@@ -1,0 +1,340 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+body {
+    padding: 1rem 1rem 4rem 1rem;
+    background: linear-gradient(135deg, #ececec 0%, #dfcef1 100%);
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.profile-logo {
+    border-radius: 50%;
+}
+
+.btn-consult {
+    padding: 1.5rem 2rem;
+    font-size: 1.3rem;
+    border: none;
+    border-radius: 40px;
+    background-color: #2e2e2e;
+    color: white;
+    font-weight: 500;
+    margin-top: 2rem;
+}
+
+.heading-para {
+    text-align: center;
+    margin-top: 2rem;
+    color: #2e2e2e;
+}
+
+.heading-para p {
+    line-height: 23px;
+    font-size: 1.3rem;
+}
+
+.youtube-logo {
+    height: 400px;
+    width: 100%;
+    outline: 1px solid red;
+    border-radius: 8px;
+    background-image: url(/def623ab-2ca0-41a8-a8cb-b6c39f31a489_removalai_preview.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #f4f4f4;
+    margin-top: 2rem;
+}
+
+.art-coding {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2rem;
+    width: 100%;
+    gap: 1rem;
+
+}
+
+.art-card {
+    height: 200px;
+    width: 50%;
+    outline: 1px solid red;
+    border-radius: 8px;
+    background-color: #b8a4e3;
+    text-align: start;
+    font-weight: bolder;
+    font-size: 1.5rem;
+    padding: 1rem;
+    color: #ececec;
+
+}
+
+
+.coding-card {
+    height: 200px;
+    width: 50%;
+    outline: 1px solid red;
+    border-radius: 8px;
+    background-color: #ee2d67;
+    text-align: start;
+    font-weight: bolder;
+    font-size: 1.5rem;
+    color: #ececec;
+    padding: 1rem;
+
+}
+
+.vlogging {
+    height: 200px;
+    width: 100%;
+    outline: 1px solid red;
+    border-radius: 8px;
+    margin-top: 2rem;
+    background-color: #c6a15b;
+    text-align: start;
+    font-weight: bolder;
+    font-size: 1.5rem;
+    color: #ececec;
+    padding: 1rem;
+}
+
+.content-creation {
+    height: 200px;
+    width: 100%;
+    outline: 1px solid red;
+    border-radius: 8px;
+    margin-top: 2rem;
+    background-color: #2e2e2e;
+    text-align: start;
+    font-weight: bolder;
+    font-size: 1.5rem;
+    color: #ececec;
+    padding: 1rem;
+}
+
+.fun-experiences {
+    height: 200px;
+    width: 100%;
+    outline: 1px solid red;
+    border-radius: 8px;
+    margin-top: 2rem;
+    background-color: #c6a15b;
+    text-align: start;
+    font-weight: bolder;
+    font-size: 1.5rem;
+    color: #ececec;
+    padding: 1rem;
+}
+
+.about-me {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.about-image {
+    width: 23rem;
+    height: 23rem;
+    border-radius: 50%;
+    margin-top: 5rem;
+}
+
+.image-classes img {
+    height: 20rem;
+    width: 18rem;
+    border-radius: 8px;
+}
+
+.image-classes {
+    display: flex;
+    gap: 2rem;
+    overflow-x: scroll;
+    margin-top: 2rem;
+
+}
+
+.conclusion {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 3rem 1rem;
+    border-radius: 8px;
+    margin-top: 5rem;
+    height: 400px;
+    line-height: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: center;
+    width: 100%;
+}
+
+.conclusion p {
+    font-size: 1.2rem;
+}
+
+.btn-consult2 {
+    padding: 1.5rem 2rem;
+    font-size: 1.3rem;
+    border: none;
+    border-radius: 40px;
+    background-color: #c6a15b;
+    color: white;
+    font-weight: 500;
+    margin-top: 2rem;
+    width: 100%;
+}
+
+.work {
+    margin-top: 5rem;
+    text-align: center;
+
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+footer img {
+    margin-top: 2rem;
+}
+
+.about-me h2 {
+    text-align: center;
+    font-family: sans-serif;
+    margin: 2rem 0 1rem 0;
+    font-size: 1.8rem;
+}
+
+.about-me p {
+    text-align: center;
+    font-size: 1.7rem;
+    line-height: 1.6rem;
+    color: #2e2e2e;
+}
+
+@media (min-width:1024px) {
+    nav {
+        padding: 1rem 11rem;
+    }
+
+    .heading-para {
+        margin-top: 5rem;
+    }
+
+    .heading-para h1 {
+        font-size: 3.8rem;
+        font-weight: bolder;
+
+    }
+
+    .card-section {
+        margin-top: 5rem;
+        padding: 0 11rem;
+        display: flex;
+        gap: 1rem;
+        width: 100wh;
+    }
+
+    .youtube-logo {
+        width: 30%;
+        height: 433px;
+    }
+
+    .group-one {
+        width: 35%;
+    }
+
+
+
+    .group-two {
+        width: 35%;
+    }
+
+    .about-me {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 9rem;
+        margin-top: 6rem;
+
+    }
+
+    .about-me div {
+        width: 40%;
+        align-items: center;
+        text-align: start;
+
+    }
+
+    .about-image {
+        width: 35rem;
+        height: 35rem;
+    }
+
+    .about-me h2 {
+        font-size: 2.8rem;
+        text-align: start;
+
+    }
+
+    .about-me p {
+        text-align: start;
+        line-height: 3rem;
+    }
+
+    .image-classes img {
+        height: 20rem;
+        width: 27rem;
+        border-radius: 8px;
+    }
+
+    .image-classes {
+        display: flex;
+        gap: 2rem;
+        overflow-x: scroll;
+        margin: 2rem 0rem;
+    }
+
+        .image-classes::-webkit-scrollbar {
+            display: none;
+        }
+
+        .conclusion {
+            padding: 4rem 11rem;
+
+
+        }
+
+        footer {
+            padding: 2rem 11rem;
+        }
+    }
+
+
+
+
+
+
+
+
+
+
+}
